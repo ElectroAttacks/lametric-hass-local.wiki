@@ -1,8 +1,8 @@
 Welcome to the LaMetric Local integration wiki.
 
-## Pages
+###  Pages
 
-- [Installation](Installation)
+## [Installation](Installation)
 - [Configuration](Configuration)
 - [Scenes (App Control)](Scenes)
 - [Services](Services)
