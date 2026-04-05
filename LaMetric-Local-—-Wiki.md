@@ -1,5 +1,3 @@
-# LaMetric Local — Wiki
-
 Welcome to the LaMetric Local integration wiki.
 
 ## Pages
