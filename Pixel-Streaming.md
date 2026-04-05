@@ -4,7 +4,7 @@ The streaming services allow you to push raw RGB pixel data to the LaMetric SKY'
 
 For full details on canvas configuration and render modes, refer to the [LaMetric Developer documentation](https://lametric-documentation.readthedocs.io/en/latest/reference-docs/device-stream.html).
 
----
+***
 
 ## `lametric_hass_local.start_stream`
 
@@ -37,7 +37,7 @@ post_process:
 { "success": true, "session_id": "<hex-session-id>" }
 ```
 
----
+***
 
 ## `lametric_hass_local.send_stream_data`
 
@@ -62,7 +62,7 @@ data:
     - [0, 0, 255]
 ```
 
----
+***
 
 ## `lametric_hass_local.stop_stream`
 

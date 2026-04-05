@@ -16,9 +16,9 @@ uv run pre-commit run --all-files
 
 Loaded platforms are defined in `custom_components/lametric_hass_local/const.py`. When adding a new platform:
 
-1. Add it to `PLATFORMS`
-2. Forward setup in `__init__.py` (`async_setup_entry` / `async_unload_entry`)
-3. Update `translations/en.json` for any new strings
+1.  Add it to `PLATFORMS`
+2.  Forward setup in `__init__.py` (`async_setup_entry` / `async_unload_entry`)
+3.  Update `translations/en.json` for any new strings
 
 ## Update interval
 
